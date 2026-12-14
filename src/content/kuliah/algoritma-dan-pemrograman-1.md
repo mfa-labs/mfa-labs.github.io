@@ -93,6 +93,11 @@ terms:
         file: '/kuliah/algoritma-dan-pemrograman-1/2026-2027-ganjil/16-rangkuman-uas.html'
         exam: '/kuliah/algoritma-dan-pemrograman-1/2026-2027-ganjil/soal-uas.html'
         examLabel: 'Soal UAS'
+      - week: 17
+        date: 2027-01-04
+        topic: 'Remedial UTS (sesi tambahan)'
+        exam: '/kuliah/algoritma-dan-pemrograman-1/2026-2027-ganjil/soal-remedial-uts.html'
+        examLabel: 'Soal Remedial UTS'
 order: 1
 draft: false
 ---
@@ -105,3 +110,4 @@ Mata kuliah dasar yang melatih cara berpikir dan merancang solusi sebelum masuk 
 - **Pekan 8** — Ujian Tengah Semester (UTS).
 - **Pekan 9–14** — seleksi, iterasi, studi kasus transaksi, pemecahan masalah, kasus data akademik, dan mini project desain algoritma.
 - **Pekan 15–16** — seminar kelas dan Ujian Akhir Semester (UAS).
+- **Sesi tambahan** — Remedial UTS.
